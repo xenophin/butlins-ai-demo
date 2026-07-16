@@ -1,0 +1,248 @@
+{
+ "breaks": [
+  {
+   "id": 101,
+   "name": "August Beach Escape",
+   "resort": "Skegness",
+   "nights": 4,
+   "when": "Mon 3 – Fri 7 Aug",
+   "pp": 159,
+   "art": "linear-gradient(135deg,#0EA5E9,#67E8F9)",
+   "emoji": "🌊",
+   "tags": [
+    "family",
+    "beach",
+    "pool",
+    "august",
+    "summer",
+    "entertainment",
+    "school-holiday"
+   ],
+   "stock": 3,
+   "perks": [
+    "Direct beach access",
+    "SPLASH waterpark included",
+    "Evening shows for all ages"
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Summer Holiday Big Week",
+   "resort": "Minehead",
+   "nights": 7,
+   "when": "Mon 10 – Mon 17 Aug",
+   "pp": 229,
+   "art": "linear-gradient(135deg,#F59E0B,#FCD34D)",
+   "emoji": "☀️",
+   "tags": [
+    "family",
+    "pool",
+    "august",
+    "summer",
+    "entertainment",
+    "school-holiday"
+   ],
+   "stock": 6,
+   "perks": [
+    "Full week of entertainment",
+    "Biggest resort — most to do",
+    "Kids' clubs all day"
+   ]
+  },
+  {
+   "id": 103,
+   "name": "Bank Holiday Beach Party",
+   "resort": "Bognor Regis",
+   "nights": 3,
+   "when": "Fri 28 – Mon 31 Aug",
+   "pp": 179,
+   "art": "linear-gradient(135deg,#E11D48,#FB7185)",
+   "emoji": "🎉",
+   "tags": [
+    "family",
+    "beach",
+    "august",
+    "weekend",
+    "entertainment",
+    "party"
+   ],
+   "stock": 2,
+   "perks": [
+    "Bank holiday line-up",
+    "Beach 5 minutes away",
+    "Fireworks finale"
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Big Weekender: Soul & Motown",
+   "resort": "Skegness",
+   "nights": 3,
+   "when": "Fri 11 – Mon 14 Sep",
+   "pp": 135,
+   "art": "linear-gradient(135deg,#7C3AED,#A78BFA)",
+   "emoji": "🎷",
+   "tags": [
+    "adults",
+    "music",
+    "september",
+    "weekend",
+    "party"
+   ],
+   "stock": 5,
+   "perks": [
+    "Adults only — 18+",
+    "Live soul & Motown acts",
+    "Late bars across resort"
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Term-Time Toddler Week",
+   "resort": "Minehead",
+   "nights": 4,
+   "when": "Mon 14 – Fri 18 Sep",
+   "pp": 85,
+   "art": "linear-gradient(135deg,#10B981,#6EE7B7)",
+   "emoji": "🧸",
+   "tags": [
+    "family",
+    "toddler",
+    "baby",
+    "september",
+    "midweek",
+    "quiet",
+    "pool",
+    "term-time"
+   ],
+   "stock": 11,
+   "perks": [
+    "Just For Tots takeover",
+    "Quieter term-time resort",
+    "Free cot & highchair"
+   ]
+  },
+  {
+   "id": 106,
+   "name": "September Saver Midweek",
+   "resort": "Bognor Regis",
+   "nights": 4,
+   "when": "Mon 21 – Fri 25 Sep",
+   "pp": 75,
+   "art": "linear-gradient(135deg,#0A2757,#3B82F6)",
+   "emoji": "💷",
+   "tags": [
+    "family",
+    "budget",
+    "september",
+    "midweek",
+    "quiet",
+    "pool",
+    "term-time",
+    "beach"
+   ],
+   "stock": 14,
+   "perks": [
+    "Lowest price this autumn",
+    "Beach on the doorstep",
+    "Ideal for pre-schoolers"
+   ]
+  },
+  {
+   "id": 107,
+   "name": "October Half-Term Spooktacular",
+   "resort": "Skegness",
+   "nights": 3,
+   "when": "Fri 23 – Mon 26 Oct",
+   "pp": 125,
+   "art": "linear-gradient(135deg,#EA580C,#FDBA74)",
+   "emoji": "🎃",
+   "tags": [
+    "family",
+    "half-term",
+    "october",
+    "entertainment",
+    "pool",
+    "school-holiday"
+   ],
+   "stock": 7,
+   "perks": [
+    "Halloween takeover",
+    "Headline family acts",
+    "Fairground unlimited rides"
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Big Weekender: Ultimate 80s",
+   "resort": "Minehead",
+   "nights": 3,
+   "when": "Fri 13 – Mon 16 Nov",
+   "pp": 142,
+   "art": "linear-gradient(135deg,#DB2777,#F472B6)",
+   "emoji": "🪩",
+   "tags": [
+    "adults",
+    "music",
+    "80s",
+    "november",
+    "weekend",
+    "party"
+   ],
+   "stock": 4,
+   "perks": [
+    "Adults only — 18+",
+    "80s icons live on stage",
+    "Silent disco till late"
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Festive Showtime Weekend",
+   "resort": "Bognor Regis",
+   "nights": 3,
+   "when": "Fri 4 – Mon 7 Dec",
+   "pp": 115,
+   "art": "linear-gradient(135deg,#B91C1C,#F87171)",
+   "emoji": "🎄",
+   "tags": [
+    "family",
+    "christmas",
+    "december",
+    "weekend",
+    "entertainment",
+    "festive"
+   ],
+   "stock": 9,
+   "perks": [
+    "Santa's grotto included",
+    "Festive markets & shows",
+    "Ice-skating rink"
+   ]
+  },
+  {
+   "id": 110,
+   "name": "Twixmas Family Getaway",
+   "resort": "Minehead",
+   "nights": 3,
+   "when": "Mon 28 – Thu 31 Dec",
+   "pp": 139,
+   "art": "linear-gradient(135deg,#0F766E,#5EEAD4)",
+   "emoji": "✨",
+   "tags": [
+    "family",
+    "december",
+    "christmas",
+    "festive",
+    "entertainment",
+    "pool"
+   ],
+   "stock": 5,
+   "perks": [
+    "New Year's Eve party",
+    "All shows included",
+    "Indoor waterpark all day"
+   ]
+  }
+ ]
+}
